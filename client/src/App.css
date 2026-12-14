@@ -1,0 +1,163 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(circle at 20% 0%, #4c1d95, #0f172a 55%);
+  background-attachment: fixed;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+  padding: 24px 16px;
+  display: grid;
+  gap: 14px;
+}
+
+h1 {
+  text-align: center;
+  margin: 0;
+  letter-spacing: 2px;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 32px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 44px;
+  margin: 4px 0 12px;
+  background: linear-gradient(90deg, #a78bfa, #38bdf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bar {
+  display: flex;
+  height: 10px;
+  border-radius: 9px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.bar i {
+  transition: width 0.5s;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #cbd5e1;
+}
+
+.chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.chips button {
+  padding: 6px 12px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.chips .on {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: #fff;
+}
+
+.main {
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(90deg, #7c3aed, #0ea5e9);
+}
+
+.link {
+  background: none;
+  border: 0;
+  color: #a5b4fc;
+  cursor: pointer;
+}
+
+.red {
+  color: #fb7185;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  color: #fff;
+}
+
+.row div {
+  flex: 1;
+  display: grid;
+  gap: 4px;
+}
+
+small,
+.muted {
+  color: #94a3b8;
+  text-align: center;
+}
+
+.ico {
+  font-size: 24px;
+}
+
+.err {
+  color: #fb7185;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
